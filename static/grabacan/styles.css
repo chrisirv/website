@@ -284,6 +284,16 @@ img {
   background: var(--amber);
 }
 
+.hero-disclaimer {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hero-disclaimer strong {
+  color: var(--amber-dark);
+}
+
 .hero-photo-frame {
   position: relative;
   border-radius: var(--radius-lg);
@@ -837,4 +847,18 @@ input[type="text"]:focus {
 .footer-note {
   font-size: 0.88rem;
   color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-disclaimers {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.footer-disclaimers strong {
+  color: #ffffff;
 }
