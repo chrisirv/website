@@ -6,3 +6,7 @@ services:
     staticPublishPath: ./public
     branch: main
     autoDeploy: true
+    routes:
+      - type: redirect
+        source: /grabacan
+        destination: /grabacan/

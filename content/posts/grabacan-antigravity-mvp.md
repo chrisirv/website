@@ -6,6 +6,8 @@ description: "Using Google Antigravity to go from a neighborhood service idea an
 tags: ["Antigravity", "Hugo", "Render", "CI/CD", "MVP", "AI"]
 ---
 
+**Live preview:** [deft.technology/grabacan](https://deft.technology/grabacan/)
+
 ### The Idea: GrabACan
 
 **GrabACan** is a simple, neighborly idea for the Summit Village Association in Bellaire, MI (49615): a recurring trash-can-to-curb return service provided by Tilly the Golden Retriever and her owner. After trash pickup, we bring empty cans back up from the street to the cottage within a few days during a regular dog walk.
@@ -41,6 +43,44 @@ While working in the same workspace, Antigravity also helped clean up the site's
 - Synced `render-build.sh` to match my local Hugo version (`0.154.4`).
 - Added a `render.yaml` Blueprint for the Render static site config.
 - Added a `.github/workflows/build.yml` check to verify `hugo --gc --minify` on pushes and pull requests to `main`.
+
+### Prompts used with Google Antigravity (copy-friendly):
+
+**1. Build the GrabACan MVP**
+
+```text
+Build a simple, mobile-friendly web app called GrabACan—a recurring trash-can-to-curb return service for the Summit Village Association neighborhood (Bellaire, MI 49615), proudly provided by Tilly the Golden Retriever and her owner.
+
+Design & Vibe:
+- Warm, friendly, neighborly aesthetic (cream/white backgrounds, forest green and golden-retriever amber accents, rounded buttons, and a playful header badge for Tilly).
+- Fast, single-page signup layout so cottage owners and renters can sign up from their phone in under 30 seconds.
+
+Core Service (MVP):
+- Focus on one simple, recurring service: 'Grab My Can' — after trash pickup, we bring your empty trash can back up from the street to your cottage within a few days during one of our regular dog walks.
+- Simple signup form (no date picker needed) with:
+  - Service window note clearly displayed: 'Recurring service — cans are brought back up within a few days after any trash pickup.'
+  - Cottage address / lot number (confirming it's within the Summit Village Association dog-walking loop in 49615)
+  - Where to put the can (e.g., 'next to the garage on the left')
+  - Number of cans & contact info (name + phone/email)
+  - Optional note for trash-day timing (e.g., 'Usual pickup day is Tuesday' or 'Leave blank if it varies')
+- Friendly confirmation screen: 'You're all set — Tilly is on the case!'
+
+'Coming Soon' / Future Services Section:
+Add a small, clean preview section at the bottom labeled Coming Soon with 'Notify Me' badge cards for:
+- Bring Cans Out to Curb (before trash pickup)
+- Round-Trip Service (out to the street and back)
+- On-Demand / Specific-Date Pickup (for one-off requests)
+- GrabACan Sticker (order an official weatherproof sticker to place on your bin so Tilly spots it right away)
+- Photo Confirmation (a quick snapshot once your can is tucked away)
+
+Keep it lightweight with local state for now so I can test the signup flow right away.
+```
+
+**2. Add preview-only messaging before launch**
+
+```text
+Go over this app and make any of the Notify Me, signup, or core service user interactions clearly state that the service is not live yet (Coming Soon / Preview Only), so visitors know entries stay locally in their browser and nothing is sent or scheduled.
+```
 
 ### Takeaway
 
