@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrabACan — Summit Village Trash Can Return Service</title>
+  <meta
+    name="description"
+    content="GrabACan is a recurring trash-can-to-curb return service for the Summit Village Association (Bellaire, MI 49615), proudly provided by Tilly the Golden Retriever and her owner."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="GrabACan home">
+        <img
+          src="images/grabacan-logo.jpeg"
+          alt="GrabACan logo featuring Tilly the Golden Retriever"
+          class="brand-logo"
+        />
+        <div class="brand-text">
+          <span class="brand-name">GrabACan</span>
+          <span class="brand-sub">Summit Village &bull; 49615</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <span class="tilly-badge" aria-label="Proudly provided by Tilly the Golden Retriever">
+          <span aria-hidden="true">🐾</span> By Tilly
+        </span>
+        <a href="#signup" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Bellaire, MI &bull; Summit Village Association</span>
+          <h1>Your empty trash can, back where it belongs.</h1>
+          <p class="hero-lead">
+            <strong>Grab My Can</strong> is a simple, recurring neighborhood service proudly
+            provided by <strong>Tilly the Golden Retriever</strong> and her owner. After trash
+            pickup, we bring your can back up from the street during one of our regular dog walks.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#signup" class="btn btn-primary btn-lg">Sign Up in 30 Seconds</a>
+            <a href="#coming-soon" class="btn btn-ghost btn-lg">Coming Soon</a>
+          </div>
+
+          <ul class="trust-list" aria-label="Service highlights">
+            <li><span class="trust-dot" aria-hidden="true"></span>No date picking needed</li>
+            <li><span class="trust-dot" aria-hidden="true"></span>Dog-walk powered</li>
+            <li><span class="trust-dot" aria-hidden="true"></span>Local &amp; neighborly</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img
+              src="images/tilly-hero.jpeg"
+              alt="Tilly the Golden Retriever wearing a green GrabACan bandana walking with her owner pulling a green trash can in Summit Village"
+              class="hero-photo"
+            />
+            <div class="hero-photo-pill">
+              <img
+                src="images/grabacan-logo.jpeg"
+                alt=""
+                class="pill-avatar"
+                aria-hidden="true"
+              />
+              <div>
+                <strong>Tilly &amp; Crew</strong>
+                <span>On the Summit Village loop</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow">How It Works</span>
+          <h2>One quick signup. Done for the season.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>Tell us where your can lives</h3>
+            <p>Share your cottage address, drop-off spot, and how many cans you have.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>Trash day happens</h3>
+            <p>After your trash is picked up, leave the rest to us — no need to message or schedule.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>Tilly brings it back up</h3>
+            <p>Within a few days after pickup, we roll your empty can back up on our regular dog walk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup Form & Confirmation -->
+    <section id="signup" class="signup-section">
+      <div class="container signup-wrapper">
+        <div class="signup-card">
+          <!-- Form View -->
+          <div id="signup-form-view">
+            <div class="signup-header">
+              <img
+                src="images/grabacan-logo.jpeg"
+                alt="GrabACan official badge"
+                class="signup-logo"
+              />
+              <div>
+                <span class="eyebrow">Core Service &bull; Grab My Can</span>
+                <h2>Join the neighborhood route</h2>
+              </div>
+            </div>
+
+            <div class="service-window-banner" role="note">
+              <span class="banner-icon" aria-hidden="true">📅</span>
+              <p>
+                <strong>Recurring service</strong> &mdash; cans are brought back up within a few
+                days after any trash pickup.
+              </p>
+            </div>
+
+            <form id="grabacan-form" novalidate>
+              <div class="field">
+                <label for="address">Cottage address or lot number <span class="req">*</span></label>
+                <input
+                  id="address"
+                  name="address"
+                  type="text"
+                  placeholder="e.g., 123 Summit Ridge Rd or Lot 42"
+                  required
+                />
+                <span class="field-hint">
+                  For cottages within the Summit Village Association dog-walking loop in 49615.
+                </span>
+              </div>
+
+              <label class="checkbox-field" for="inLoop">
+                <input id="inLoop" name="inLoop" type="checkbox" required />
+                <span>
+                  Yes, my cottage is inside the <strong>Summit Village Association (49615)</strong>
+                  dog-walking loop.
+                </span>
+              </label>
+
+              <div class="field">
+                <label for="placement">Where should we put your can? <span class="req">*</span></label>
+                <input
+                  id="placement"
+                  name="placement"
+                  type="text"
+                  placeholder="e.g., Next to the garage on the left"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <span class="label-text">Number of cans <span class="req">*</span></span>
+                <div class="can-picker" role="group" aria-label="Number of cans">
+                  <button type="button" class="can-btn is-active" data-cans="1">1</button>
+                  <button type="button" class="can-btn" data-cans="2">2</button>
+                  <button type="button" class="can-btn" data-cans="3">3</button>
+                  <button type="button" class="can-btn" data-cans="4+">4+</button>
+                </div>
+                <input id="canCount" name="canCount" type="hidden" value="1" />
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Your name <span class="req">*</span></label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="First &amp; last name"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="contact">Phone or email <span class="req">*</span></label>
+                  <input
+                    id="contact"
+                    name="contact"
+                    type="text"
+                    placeholder="(231) 555-0199 or you@email.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="pickupNote">
+                  Trash-day timing note <span class="optional">(optional)</span>
+                </label>
+                <input
+                  id="pickupNote"
+                  name="pickupNote"
+                  type="text"
+                  placeholder="e.g., Usual pickup day is Tuesday — leave blank if it varies"
+                />
+              </div>
+
+              <p id="form-error" class="form-error" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                Start &ldquo;Grab My Can&rdquo; Service
+              </button>
+              <p class="form-footnote">
+                Local MVP preview: your signup is saved in your browser so you can test the flow right away.
+              </p>
+            </form>
+          </div>
+
+          <!-- Confirmation View -->
+          <div id="confirmation-view" class="confirmation-view" hidden>
+            <img
+              src="images/grabacan-logo.jpeg"
+              alt="GrabACan badge"
+              class="confirm-logo"
+            />
+            <span class="confirm-pill">Confirmed</span>
+            <h2>You&rsquo;re all set &mdash; Tilly is on the case!</h2>
+            <p class="confirm-sub">
+              We&rsquo;ve got your cottage on the recurring route. After your next trash pickup,
+              we&rsquo;ll bring your empty can back up within a few days on our dog walk.
+            </p>
+
+            <dl id="confirm-summary" class="summary-list"></dl>
+
+            <div class="confirm-actions">
+              <button type="button" id="edit-btn" class="btn btn-ghost">Edit Details</button>
+              <button type="button" id="new-signup-btn" class="btn btn-primary">
+                Add Another Cottage
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coming Soon Section -->
+    <section id="coming-soon" class="coming-soon">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow eyebrow-amber">Coming Soon</span>
+          <h2>More helpful perks on the roadmap</h2>
+          <p class="section-sub">
+            Tap <strong>Notify Me</strong> on any feature you&rsquo;d like to see next in Summit Village.
+          </p>
+        </div>
+
+        <div class="coming-grid">
+          <article class="coming-card">
+            <div class="coming-top">
+              <span class="coming-icon" aria-hidden="true">⬆️</span>
+              <span class="soon-badge">Soon</span>
+            </div>
+            <h3>Bring Cans Out to Curb</h3>
+            <p>We&rsquo;ll roll your cans down to the street before trash pickup day.</p>
+            <button type="button" class="notify-btn" data-feature="curb-out">Notify Me</button>
+          </article>
+
+          <article class="coming-card">
+            <div class="coming-top">
+              <span class="coming-icon" aria-hidden="true">🔄</span>
+              <span class="soon-badge">Soon</span>
+            </div>
+            <h3>Round-Trip Service</h3>
+            <p>Full curb-to-cottage care: out to the street before pickup and back afterward.</p>
+            <button type="button" class="notify-btn" data-feature="round-trip">Notify Me</button>
+          </article>
+
+          <article class="coming-card">
+            <div class="coming-top">
+              <span class="coming-icon" aria-hidden="true">📆</span>
+              <span class="soon-badge">Soon</span>
+            </div>
+            <h3>On-Demand / Specific-Date Pickup</h3>
+            <p>Need a one-off return after a busy weekend or rental turnover? Book a single date.</p>
+            <button type="button" class="notify-btn" data-feature="on-demand">Notify Me</button>
+          </article>
+
+          <article class="coming-card coming-card-sticker">
+            <div class="coming-top">
+              <img
+                src="images/grabacan-logo.jpeg"
+                alt="GrabACan weatherproof sticker preview"
+                class="sticker-thumb"
+              />
+              <span class="soon-badge">Soon</span>
+            </div>
+            <h3>GrabACan Sticker</h3>
+            <p>
+              Order an official weatherproof sticker to place on your bin so Tilly spots it right away.
+            </p>
+            <button type="button" class="notify-btn" data-feature="sticker">Notify Me</button>
+          </article>
+
+          <article class="coming-card">
+            <div class="coming-top">
+              <span class="coming-icon" aria-hidden="true">📸</span>
+              <span class="soon-badge">Soon</span>
+            </div>
+            <h3>Photo Confirmation</h3>
+            <p>Get a quick snapshot once your empty can is neatly tucked back away.</p>
+            <button type="button" class="notify-btn" data-feature="photo-confirm">Notify Me</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="images/grabacan-logo.jpeg"
+          alt="GrabACan logo"
+          class="footer-logo"
+        />
+        <div>
+          <strong>GrabACan</strong>
+          <p>Summit Village Association &bull; Bellaire, MI 49615</p>
+        </div>
+      </div>
+      <p class="footer-note">
+        Proudly provided by Tilly the Golden Retriever &amp; her owner.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
