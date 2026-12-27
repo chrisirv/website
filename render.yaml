@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: deft-technology
+    runtime: static
+    buildCommand: ./render-build.sh
+    staticPublishPath: ./public
+    branch: main
+    autoDeploy: true

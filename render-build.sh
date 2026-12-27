@@ -4,7 +4,7 @@
 set -o errexit
 
 # Define the version we need
-HUGO_VERSION=0.146.0
+HUGO_VERSION=0.154.4
 
 # Download Hugo Extended from GitHub
 wget https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz
