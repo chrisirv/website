@@ -173,7 +173,7 @@
   function syncNotifyButton(btn) {
     const active = savedNotify.has(btn.dataset.feature);
     btn.classList.toggle("is-saved", active);
-    btn.textContent = active ? "✓ On the waitlist" : "Notify Me";
+    btn.textContent = active ? "✓ Saved locally (not live yet)" : "Notify Me (Coming Soon)";
     btn.setAttribute("aria-pressed", String(active));
   }
 
